@@ -136,8 +136,6 @@ class YourAgent(Agent):
    prefix that matches an entry in `plotting._MARKER_MAP` (or add a new one)
    to get the right marker shape.
 
-No other files need to change.
-
-# Sample output
+## Sample output
 
 ![1783546554625](image/README/1783546554625.png)
