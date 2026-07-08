@@ -38,3 +38,8 @@ htmlcov/
 *.png
 *.pdf
 results/
+
+# But keep README screenshots committed
+!image/
+!image/README/
+!image/README/*.png
